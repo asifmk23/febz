@@ -1,0 +1,806 @@
+/* ==========================================================================
+   PROJECT: A LITTLE WORLD MADE FOR FEBEENA ❤️
+   Design System: Luxury Romantic Editorial with Cinematic Storytelling
+   Palette:
+     Blush Pink:     #F7DDE5
+     Rose Gold:      #C58A91
+     Burgundy:       #642B40
+     Warm Cream:     #FFF8F0
+     Champagne Gold: #D9B77C
+     Soft White:     #FFFFFF
+   ========================================================================== */
+
+:root {
+  --blush: #F7DDE5;
+  --rose-gold: #C58A91;
+  --burgundy: #642B40;
+  --burgundy-deep: #3D1626;
+  --warm-cream: #FFF8F0;
+  --champagne: #D9B77C;
+  --soft-white: #FFFFFF;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-hand: 'Caveat', cursive;
+  --font-script: 'Great Vibes', cursive;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: auto;
+  background-color: var(--warm-cream);
+  color: var(--burgundy-deep);
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  min-height: 100vh;
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-handwriting {
+  font-family: var(--font-hand);
+}
+
+.font-calligraphy {
+  font-family: var(--font-script);
+}
+
+/* Cinematic Slow Shifting Romantic Gradient Backgrounds */
+.bg-secret-night {
+  background:
+    radial-gradient(circle at 20% 18%, rgba(217, 183, 124, 0.24) 0%, transparent 45%),
+    radial-gradient(circle at 82% 24%, rgba(197, 138, 145, 0.34) 0%, transparent 48%),
+    radial-gradient(circle at 50% 88%, rgba(247, 221, 229, 0.18) 0%, transparent 55%),
+    linear-gradient(145deg, #2B0F1B 0%, #4E1E31 45%, #642B40 78%, #3B1525 100%);
+  background-size: 160% 160%;
+  animation: auroraShift 18s ease-in-out infinite alternate;
+}
+
+.bg-romantic-dawn {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(247, 221, 229, 0.85) 0%, transparent 45%),
+    radial-gradient(circle at 85% 15%, rgba(217, 183, 124, 0.32) 0%, transparent 42%),
+    radial-gradient(circle at 75% 82%, rgba(197, 138, 145, 0.36) 0%, transparent 50%),
+    linear-gradient(160deg, #FFF8F0 0%, #FBEAEF 42%, #F7DDE5 75%, #FFF8F0 100%);
+  background-size: 170% 170%;
+  animation: auroraShift 22s ease-in-out infinite alternate;
+}
+
+@keyframes auroraShift {
+  0% { background-position: 0% 20%; }
+  50% { background-position: 100% 60%; }
+  100% { background-position: 30% 100%; }
+}
+
+/* Luxury Glassmorphism Surfaces */
+.glass-dark {
+  background: linear-gradient(155deg, rgba(255, 248, 240, 0.14) 0%, rgba(247, 221, 229, 0.07) 100%);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid rgba(247, 221, 229, 0.26);
+  box-shadow:
+    0 28px 70px -15px rgba(17, 4, 10, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+
+.glass-cream {
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.84) 0%, rgba(255, 248, 240, 0.72) 100%);
+  backdrop-filter: blur(18px) saturate(130%);
+  -webkit-backdrop-filter: blur(18px) saturate(130%);
+  border: 1px solid rgba(197, 138, 145, 0.28);
+  box-shadow:
+    0 20px 50px -15px rgba(100, 43, 64, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Luxury Buttons */
+.btn-burgundy {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #7A344E 0%, #642B40 55%, #4C1E2F 100%);
+  color: #FFF8F0;
+  border: 1px solid rgba(217, 183, 124, 0.45);
+  box-shadow:
+    0 14px 34px -8px rgba(100, 43, 64, 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.btn-burgundy:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 20px 40px -8px rgba(100, 43, 64, 0.58),
+    0 0 24px rgba(217, 183, 124, 0.35);
+}
+
+.btn-burgundy:active {
+  transform: translateY(0) scale(0.985);
+}
+
+.btn-champagne {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #E7CA94 0%, #D9B77C 50%, #C59B5F 100%);
+  color: #3D1626;
+  border: 1px solid rgba(255, 248, 240, 0.6);
+  box-shadow:
+    0 14px 32px -8px rgba(217, 183, 124, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.btn-champagne:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 38px -6px rgba(217, 183, 124, 0.62);
+}
+
+/* Shimmer sweep overlay */
+.shimmer-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  transform: skewX(-22deg);
+  animation: btnShimmer 4.5s infinite;
+}
+
+@keyframes btnShimmer {
+  0%, 60% { left: -120%; }
+  100% { left: 160%; }
+}
+
+/* Ambient Particle Canvas */
+#ambient-canvas,
+#celebration-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+#ambient-canvas {
+  z-index: 5;
+}
+
+#celebration-canvas {
+  z-index: 90;
+}
+
+/* ==========================================================================
+   REAL 3D LUXURY BOUTIQUE GIFT BOX CARDS (Zero Text Overlap, Equal-Height Grid)
+   ========================================================================== */
+.gift-card {
+  position: relative;
+  height: 100%;
+  border-radius: 1.65rem;
+  transition: box-shadow 0.4s ease, border-color 0.35s ease;
+  will-change: transform;
+}
+
+/* Hover lift handled on inner wrapper so GSAP entrance never conflicts with CSS transform! */
+.gift-box-3d {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: 1.65rem;
+  background: linear-gradient(165deg, #FBF0EC 0%, #F5DCE4 48%, #EDD0DA 100%);
+  border: 1.5px solid rgba(217, 183, 124, 0.62);
+  box-shadow:
+    0 22px 48px -16px rgba(100, 43, 64, 0.24),
+    0 4px 12px rgba(100, 43, 64, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.42s ease;
+  overflow: visible;
+}
+
+.gift-card:hover .gift-box-3d {
+  transform: translateY(-7px);
+  box-shadow:
+    0 32px 64px -16px rgba(100, 43, 64, 0.34),
+    0 0 26px rgba(217, 183, 124, 0.26);
+}
+
+/* Alternating Royal Burgundy Velvet edition for select boxes & Finale */
+.gift-box-3d.box-velvet {
+  background: linear-gradient(165deg, #74324B 0%, #5B2439 52%, #431829 100%);
+  border-color: rgba(217, 183, 124, 0.72);
+  box-shadow:
+    0 24px 52px -14px rgba(58, 18, 34, 0.46),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+/* 3D Overhanging Gift Box Lid at the Top */
+.gift-box-lid {
+  position: relative;
+  margin: -2px -4px 0 -4px;
+  height: 54px;
+  border-radius: 1.45rem 1.45rem 0.55rem 0.55rem;
+  background: linear-gradient(180deg, #7B3650 0%, #642B40 68%, #4F2032 100%);
+  border: 1.5px solid rgba(217, 183, 124, 0.78);
+  box-shadow:
+    0 11px 20px -6px rgba(61, 22, 38, 0.34),
+    inset 0 2px 3px rgba(255, 240, 245, 0.28);
+  z-index: 12;
+  transition: transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.45s ease;
+}
+
+.box-velvet .gift-box-lid {
+  background: linear-gradient(180deg, #8A3D5A 0%, #6B2D44 68%, #511F32 100%);
+}
+
+.gift-card:hover:not(.is-unlocked) .gift-box-lid {
+  transform: translateY(-4px) rotate(-0.8deg);
+}
+
+/* Center Satin Champagne Gold Vertical Ribbon */
+.gift-satin-ribbon-v {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 34px;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, #BA9155 0%, #E8CC93 28%, #FFF3D6 50%, #DFBE80 74%, #B58B4F 100%);
+  box-shadow:
+    -2px 0 8px rgba(61, 22, 38, 0.12),
+    2px 0 8px rgba(61, 22, 38, 0.12);
+  pointer-events: none;
+  z-index: 1;
+  border-radius: 0 0 4px 4px;
+  transition: opacity 0.45s ease;
+}
+
+.gift-lid-ribbon-v {
+  position: absolute;
+  inset-y: 0;
+  left: 50%;
+  width: 36px;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, #B58B4F 0%, #F1D7A2 32%, #FFF7E2 50%, #DFBE80 75%, #AC8146 100%);
+  box-shadow: 0 0 12px rgba(217, 183, 124, 0.4);
+}
+
+/* Sculpted 3D Couture Satin Bow Sitting on Top of the Gift Box Lid */
+.gift-couture-bow {
+  position: absolute;
+  left: 50%;
+  top: -19px;
+  transform: translateX(-50%);
+  width: 88px;
+  height: 44px;
+  z-index: 16;
+  filter: drop-shadow(0 6px 10px rgba(45, 14, 27, 0.34));
+  transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.45s ease;
+  pointer-events: none;
+}
+
+.gift-card:hover:not(.is-unlocked) .gift-couture-bow {
+  transform: translateX(-50%) scale(1.08);
+}
+
+/* Unlocked State: Lid opens gently & reveals gold keepsake interior */
+.gift-card.is-unlocked .gift-couture-bow {
+  transform: translateX(-50%) scale(0.86);
+  opacity: 0.72;
+}
+
+.gift-card.is-unlocked .gift-box-lid {
+  background: linear-gradient(180deg, #E8CC93 0%, #D9B77C 68%, #C39D60 100%);
+  border-color: #FFF8F0;
+}
+
+.gift-card.is-unlocked .gift-satin-ribbon-v {
+  opacity: 0.35;
+}
+
+/* Luxury Die-Cut Cream & Gold Foil Gift Tag Mounted cleanly in front of the ribbon */
+.gift-luxury-tag {
+  position: relative;
+  z-index: 10;
+  margin: 1.15rem 1.1rem 1.15rem 1.1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.35rem 1.35rem 1.2rem 1.35rem;
+  border-radius: 1.25rem;
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.97) 0%, rgba(255, 249, 242, 0.96) 100%);
+  border: 1px solid rgba(217, 183, 124, 0.55);
+  box-shadow:
+    0 14px 30px -10px rgba(61, 22, 38, 0.18),
+    inset 0 0 0 3px rgba(255, 248, 240, 0.8),
+    inset 0 0 0 4px rgba(217, 183, 124, 0.22);
+}
+
+.box-velvet.box-finale .gift-luxury-tag {
+  background: linear-gradient(165deg, rgba(66, 23, 40, 0.94) 0%, rgba(44, 15, 27, 0.96) 100%);
+  border-color: rgba(217, 183, 124, 0.65);
+  box-shadow:
+    0 16px 34px -10px rgba(15, 3, 9, 0.55),
+    inset 0 0 0 3px rgba(66, 23, 40, 0.8),
+    inset 0 0 0 4px rgba(217, 183, 124, 0.28);
+}
+
+/* Bespoke Luxury Gold & Burgundy Medallion Icon Holder */
+.luxury-icon-medallion {
+  width: 3.35rem;
+  height: 3.35rem;
+  border-radius: 1rem;
+  background: linear-gradient(145deg, #FFFDF9 0%, #F9E6EC 55%, #F2D3DD 100%);
+  border: 1px solid rgba(217, 183, 124, 0.65);
+  box-shadow:
+    0 8px 18px -6px rgba(100, 43, 64, 0.2),
+    inset 0 1px 0 #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #642B40;
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.gift-card:hover .luxury-icon-medallion {
+  transform: scale(1.08) rotate(-3deg);
+}
+
+/* Polaroid Masonry Gallery */
+.masonry-grid {
+  column-count: 1;
+  column-gap: 1.35rem;
+}
+
+@media (min-width: 640px) {
+  .masonry-grid {
+    column-count: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .masonry-grid {
+    column-count: 3;
+  }
+}
+
+.polaroid-card {
+  break-inside: avoid;
+  margin-bottom: 1.5rem;
+  background: #FFFFFF;
+  padding: 0.85rem 0.85rem 1.35rem 0.85rem;
+  border-radius: 0.75rem;
+  box-shadow:
+    0 16px 38px -12px rgba(100, 43, 64, 0.18),
+    0 2px 6px rgba(100, 43, 64, 0.06);
+  border: 1px solid rgba(197, 138, 145, 0.18);
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+.polaroid-card:nth-child(odd) {
+  transform: rotate(-1.3deg);
+}
+
+.polaroid-card:nth-child(even) {
+  transform: rotate(1.3deg);
+}
+
+.polaroid-card:hover {
+  transform: rotate(0deg) translateY(-6px) scale(1.015);
+  box-shadow: 0 24px 48px -12px rgba(100, 43, 64, 0.28);
+  z-index: 5;
+}
+
+/* Floating Heart Cards (Surprise 03) */
+.heart-float-card {
+  animation: gentleBob 4.8s ease-in-out infinite;
+  perspective: 1000px;
+}
+
+.heart-float-card:nth-child(2n) {
+  animation-delay: -1.6s;
+}
+
+.heart-float-card:nth-child(3n) {
+  animation-delay: -3.1s;
+}
+
+@keyframes gentleBob {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+/* 3D Envelope & Wax Seal Styling (Surprise 01, 05, and Final Heartfelt Letter) */
+.wax-seal {
+  width: 78px;
+  height: 78px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 32% 30%, #9C3A58 0%, #642B40 58%, #421728 100%);
+  box-shadow:
+    0 10px 24px rgba(66, 23, 40, 0.45),
+    inset 0 2px 5px rgba(255, 220, 230, 0.38),
+    inset 0 -4px 8px rgba(25, 6, 14, 0.65);
+  border: 2px solid rgba(217, 183, 124, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.4s ease;
+}
+
+.wax-seal::before {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border-radius: 9999px;
+  border: 1px dashed rgba(217, 183, 124, 0.55);
+}
+
+.envelope-stage:hover .wax-seal {
+  transform: scale(1.07) rotate(-4deg);
+  box-shadow: 0 14px 30px rgba(100, 43, 64, 0.55), 0 0 22px rgba(217, 183, 124, 0.4);
+}
+
+/* Warm Cream Letter Paper Texture */
+.cream-letter-paper {
+  background-color: #FFF8F0;
+  background-image:
+    radial-gradient(rgba(197, 138, 145, 0.08) 1px, transparent 0),
+    linear-gradient(to bottom, transparent 96%, rgba(197, 138, 145, 0.14) 97%),
+    linear-gradient(135deg, rgba(255, 252, 247, 0.96) 0%, rgba(253, 242, 232, 0.96) 100%);
+  background-size: 24px 24px, 100% 2.35rem, 100% 100%;
+  box-shadow:
+    0 30px 80px -15px rgba(61, 22, 38, 0.28),
+    0 0 0 1px rgba(217, 183, 124, 0.38),
+    inset 0 0 60px rgba(197, 138, 145, 0.12);
+  position: relative;
+}
+
+/* Special Place Ken Burns Slow Cinematic Drift */
+.ken-burns-scene {
+  animation: kenBurnsDrift 26s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes kenBurnsDrift {
+  0% { transform: scale(1.02) translate(0%, 0%); }
+  100% { transform: scale(1.12) translate(-1.5%, -1%); }
+}
+
+/* Animated Birthday Cake & Glowing Flickering Candles */
+.candle-flame {
+  width: 14px;
+  height: 24px;
+  background: radial-gradient(ellipse at 50% 72%, #FFFDF7 0%, #FFE082 38%, #FF9800 74%, rgba(255, 87, 34, 0) 100%);
+  border-radius: 50% 50% 36% 36% / 65% 65% 35% 35%;
+  box-shadow:
+    0 0 16px 5px rgba(255, 196, 77, 0.72),
+    0 0 34px 10px rgba(217, 183, 124, 0.48);
+  transform-origin: 50% 90%;
+  animation: flameFlicker 1.5s ease-in-out infinite alternate;
+}
+
+.candle-flame:nth-child(2n) {
+  animation-duration: 1.25s;
+  animation-delay: -0.4s;
+}
+
+.candle-flame.blown-out {
+  opacity: 0;
+  transform: scale(0.1) translateY(-12px);
+  transition: all 0.45s ease-out;
+}
+
+@keyframes flameFlicker {
+  0%   { transform: rotate(-3deg) scale(0.96, 1.03); }
+  50%  { transform: rotate(2.5deg) scale(1.04, 0.97); }
+  100% { transform: rotate(-1.5deg) scale(0.99, 1.06); }
+}
+
+/* Soundwave bars for music toggle */
+.sound-bar {
+  display: inline-block;
+  width: 2.5px;
+  background: currentColor;
+  border-radius: 99px;
+  animation: soundBounce 0.9s ease-in-out infinite alternate;
+}
+.sound-bar:nth-child(1) { height: 7px; animation-delay: 0s; }
+.sound-bar:nth-child(2) { height: 13px; animation-delay: 0.2s; }
+.sound-bar:nth-child(3) { height: 9px; animation-delay: 0.4s; }
+.sound-bar:nth-child(4) { height: 12px; animation-delay: 0.15s; }
+
+.music-paused .sound-bar {
+  animation-play-state: paused;
+  height: 4px !important;
+}
+
+@keyframes soundBounce {
+  0%   { transform: scaleY(0.45); }
+  100% { transform: scaleY(1.15); }
+}
+
+/* Typewriter blinking cursor */
+.typewriter-cursor::after {
+  content: '|';
+  display: inline-block;
+  margin-left: 2px;
+  color: var(--rose-gold);
+  animation: cursorBlink 0.9s infinite;
+}
+
+@keyframes cursorBlink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+/* ==========================================================================
+   Live Ink-Pen Handwriting Animation for the Final Heartfelt Letter
+   ========================================================================== */
+.handwriting-pen-nib {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 3px;
+  vertical-align: baseline;
+  transform-origin: bottom left;
+  animation: quillWriteMotion 0.36s ease-in-out infinite alternate;
+  filter: drop-shadow(0 4px 6px rgba(100, 43, 64, 0.28));
+  pointer-events: none;
+  user-select: none;
+}
+
+@keyframes quillWriteMotion {
+  0%   { transform: translate(0px, 0px) rotate(-8deg); }
+  50%  { transform: translate(2px, -3px) rotate(4deg); }
+  100% { transform: translate(1px, 1px) rotate(-4deg); }
+}
+
+.ink-stroke-reveal {
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 1.45s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.ink-stroke-reveal.is-drawn {
+  clip-path: inset(0 0% 0 0);
+}
+
+.fresh-ink-word {
+  display: inline;
+  animation: wetInkDry 0.55s ease-out forwards;
+}
+
+@keyframes wetInkDry {
+  0% {
+    opacity: 0.15;
+    color: #9A3B5C;
+    text-shadow: 0 0 8px rgba(197, 138, 145, 0.55);
+  }
+  100% {
+    opacity: 1;
+    color: #3E1929;
+    text-shadow: none;
+  }
+}
+
+.signature-flourish-svg path {
+  stroke-dasharray: 420;
+  stroke-dashoffset: 420;
+  transition: stroke-dashoffset 1.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.signature-flourish-svg.is-drawn path {
+  stroke-dashoffset: 0;
+}
+
+/* ==========================================================================
+   Interactive Together-Selfie Studio & Developing Polaroid Frame
+   ========================================================================== */
+.camera-flash-overlay {
+  position: fixed;
+  inset: 0;
+  background: #FFFDF9;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 95;
+  transition: opacity 0.12s ease-out;
+}
+
+.camera-flash-overlay.flash-active {
+  opacity: 0.95;
+}
+
+.polaroid-develop-card {
+  animation: polaroidDevelop 1.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes polaroidDevelop {
+  0% {
+    opacity: 0;
+    filter: brightness(1.85) contrast(0.65) sepia(0.35) blur(5px);
+    transform: translateY(26px) scale(0.94) rotate(-2deg);
+  }
+  60% {
+    opacity: 1;
+    filter: brightness(1.15) contrast(0.92) sepia(0.1) blur(1px);
+  }
+  100% {
+    opacity: 1;
+    filter: brightness(1) contrast(1) sepia(0) blur(0);
+    transform: translateY(0) scale(1) rotate(-0.8deg);
+  }
+}
+
+/* ==========================================================================
+   ULTRA-PREMIUM WEBAPP & MOBILE LOCK-SCREEN PASSCODE SYSTEM
+   ========================================================================== */
+
+/* Subtle editorial silk grain overlay for ultra-luxury tactile feel */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  opacity: 0.028;
+  background-image: radial-gradient(#642B40 0.75px, transparent 0.75px);
+  background-size: 18px 18px;
+}
+
+/* Ultra-Luxury Mobile Lock Screen Shell */
+.mobile-lock-shell {
+  background: linear-gradient(165deg, rgba(255, 248, 240, 0.13) 0%, rgba(100, 43, 64, 0.24) 55%, rgba(28, 9, 17, 0.52) 100%);
+  backdrop-filter: blur(28px) saturate(160%);
+  -webkit-backdrop-filter: blur(28px) saturate(160%);
+  border: 1px solid rgba(247, 221, 229, 0.26);
+  box-shadow:
+    0 36px 90px -18px rgba(8, 2, 5, 0.78),
+    0 0 0 1px rgba(217, 183, 124, 0.16),
+    inset 0 1px 1px rgba(255, 255, 255, 0.32);
+}
+
+/* PIN Indicator Dots */
+.pin-dot {
+  width: 15px;
+  height: 15px;
+  border-radius: 9999px;
+  border: 1.5px solid rgba(217, 183, 124, 0.68);
+  background: rgba(255, 248, 240, 0.08);
+  transition: all 0.24s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.pin-dot.is-filled {
+  background: radial-gradient(circle at 35% 35%, #FFFDF7 0%, #F1D399 45%, #D9B77C 100%);
+  border-color: #FFF8F0;
+  transform: scale(1.22);
+  box-shadow:
+    0 0 14px rgba(217, 183, 124, 0.85),
+    0 0 26px rgba(247, 221, 229, 0.45);
+}
+
+.pin-dot.is-error {
+  background: #FB7185;
+  border-color: #FFE4E6;
+  box-shadow: 0 0 16px rgba(251, 113, 133, 0.85);
+}
+
+/* Tactile iOS-Style Frosted Glass Keypad Buttons */
+.pin-key-btn {
+  width: 4.35rem;
+  height: 4.35rem;
+  border-radius: 9999px;
+  background: linear-gradient(155deg, rgba(255, 248, 240, 0.15) 0%, rgba(247, 221, 229, 0.06) 100%);
+  border: 1px solid rgba(247, 221, 229, 0.24);
+  box-shadow:
+    0 10px 24px -6px rgba(12, 3, 7, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.26);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #FFF8F0;
+  user-select: none;
+  cursor: pointer;
+  transition: transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (min-width: 400px) {
+  .pin-key-btn {
+    width: 4.65rem;
+    height: 4.65rem;
+  }
+}
+
+.pin-key-btn:hover {
+  background: linear-gradient(155deg, rgba(255, 248, 240, 0.24) 0%, rgba(217, 183, 124, 0.16) 100%);
+  border-color: rgba(217, 183, 124, 0.55);
+}
+
+.pin-key-btn:active,
+.pin-key-btn.key-pressed {
+  transform: scale(0.91);
+  background: linear-gradient(145deg, rgba(217, 183, 124, 0.48) 0%, rgba(197, 138, 145, 0.35) 100%);
+  border-color: rgba(255, 248, 240, 0.85);
+  box-shadow: 0 0 24px rgba(217, 183, 124, 0.55);
+}
+
+/* Luxury Elevated WebApp Surface Cards */
+.webapp-luxury-card {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 248, 240, 0.84) 100%);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid rgba(217, 183, 124, 0.36);
+  box-shadow:
+    0 24px 60px -16px rgba(100, 43, 64, 0.15),
+    0 2px 10px rgba(100, 43, 64, 0.04),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+/* Floating Bottom iOS WebApp Dock */
+.webapp-bottom-dock {
+  background: linear-gradient(160deg, rgba(46, 17, 29, 0.88) 0%, rgba(76, 30, 49, 0.92) 100%);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid rgba(217, 183, 124, 0.42);
+  box-shadow:
+    0 22px 50px -10px rgba(22, 6, 13, 0.62),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  padding-bottom: calc(0.4rem + env(safe-area-inset-bottom, 0px));
+}
+
+.dock-nav-item {
+  transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dock-nav-item.is-active {
+  background: linear-gradient(135deg, #E7CA94 0%, #D9B77C 100%);
+  color: #3D1626;
+  box-shadow: 0 6px 18px rgba(217, 183, 124, 0.45);
+}
+
+/* Velvet Mystery Veil for Real-Life Cake & Gift Hamper Cards */
+.real-gift-veil {
+  background:
+    radial-gradient(circle at 50% 35%, rgba(217, 183, 124, 0.26) 0%, transparent 62%),
+    linear-gradient(150deg, #4D1E31 0%, #642B40 48%, #361321 100%);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.real-gift-card.is-unveiled .real-gift-veil {
+  opacity: 0;
+  transform: translateY(-18px) scale(1.04);
+  pointer-events: none;
+}
+
+/* Reduced Motion & Manual Pause Decorative Animations Support */
+@media (prefers-reduced-motion: reduce) {
+  .bg-secret-night,
+  .bg-romantic-dawn,
+  .shimmer-btn::after,
+  .heart-float-card,
+  .ken-burns-scene,
+  .candle-flame {
+    animation: none !important;
+  }
+}
+
+body.motion-paused .bg-secret-night,
+body.motion-paused .bg-romantic-dawn,
+body.motion-paused .shimmer-btn::after,
+body.motion-paused .heart-float-card,
+body.motion-paused .ken-burns-scene,
+body.motion-paused .candle-flame {
+  animation-play-state: paused !important;
+}
